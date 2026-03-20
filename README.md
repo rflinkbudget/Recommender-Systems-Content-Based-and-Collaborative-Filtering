@@ -1,12 +1,10 @@
-# M25DE1013_CSL7110_Assignment3
-
 Executed MovieLens recommender-systems assignment submission, organized as a clean notebook-plus-module project for easier maintenance and GitHub presentation.
 
-## Project Layout
 
 - `recommender_systems_assignment_solution.ipynb`: the main notebook with all tasks, outputs, plots, and interpretations.
 - `full_dataset_solution.py`: reusable implementation layer that keeps model-building logic out of the notebook.
 - `data/`: local storage for the downloaded MovieLens dataset.
+
 
 The notebook keeps the original assignment scope and walks through:
 
@@ -43,3 +41,10 @@ Then open and run:
 ```bash
 jupyter notebook recommender_systems_assignment_solution.ipynb
 ```
+
+## GitHub Notes
+
+- The notebook is saved with outputs for review.
+- The Python module mirrors the notebook tasks so code changes are easier to track.
+- Charts are generated with plain `matplotlib`, so there is one less plotting dependency to manage.
+- Large data files are kept out of version control through `.gitignore`.
