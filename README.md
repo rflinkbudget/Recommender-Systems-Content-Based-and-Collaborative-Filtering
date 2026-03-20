@@ -1,4 +1,4 @@
-# M25DE1013_CSL7110_Assignment-3
+# M25DE1013_CSL7110_Assignment3
 
 Executed MovieLens recommender-systems assignment submission, organized as a clean notebook-plus-module project for easier maintenance and GitHub presentation.
 
